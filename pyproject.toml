@@ -35,7 +35,7 @@ readme = 'README.rst'
 authors = [
     { name = 'Gustavo Sverzut Barbieri', email = 'barbieri@profusion.mobi' },
 ]
-license = 'ISCL'
+license = 'ISC'
 keywords = ['graphql', 'client', 'http', 'endpoint']
 classifiers=[
     'Development Status :: 4 - Beta',
